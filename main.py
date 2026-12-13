@@ -2,13 +2,13 @@ from glob import glob
 from operator import itemgetter
 
 path = glob('/input/*')[0]
-numbers = map(int, open(path, 'rb').read().split())
-n = next(numbers)
-m = next(numbers)
+it = map(int, open(path, 'rb').read().split())
+n = next(it)
+m = next(it)
 total = 0
 need = n - 1
 if m >= need and need:
-    edges = sorted(zip(numbers, numbers, numbers), key=itemgetter(2))
+    edges = sorted(zip(it, it, it), key=itemgetter(2))
     parent = list(range(n))
     size = [1] * n
     for u, v, w in edges:

@@ -6,6 +6,10 @@
 
 Fast exact minimum spanning tree solver in pure Python: C-speed integer parsing, edges sorted by weight with an itemgetter key, and Kruskal union-find with path halving and union by size. Reads the graph from `/input/<id>.in` and writes the MST total weight (or -1 when disconnected) to `/output/<id>.out`.
 
+## Notes
+
+Weights are exact Python integers (no floating point), loops and repeated edges are handled, a single vertex answers 0, and a disconnected graph answers -1. The union-find stops as soon as the tree has n-1 edges.
+
 ## Run it
 
 ```sh
